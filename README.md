@@ -1,5 +1,6 @@
 # Quiet Sharpe Ladder
 
+[![make.fun · desk-sharpe-climb-20261217](https://make.fun/badge/desk-sharpe-climb-20261217.svg)](https://make.fun/bounty/desk-sharpe-climb-20261217?utm_source=github&utm_medium=readme&utm_campaign=desk-sharpe-climb-20261217)
 [![make.fun rank](https://make.fun/badge/desk-sharpe-climb-20261217/partpartong/quiet-sharpe-ladder/rank.svg)](https://make.fun/bounties/desk-sharpe-climb-20261217)
 [![make.fun reward](https://make.fun/badge/desk-sharpe-climb-20261217/partpartong/quiet-sharpe-ladder/reward.svg)](https://make.fun/bounties/desk-sharpe-climb-20261217)
 
@@ -17,6 +18,7 @@ strategy is developed and run from the desk environment during the round.
 - Repository: `partpartong/quiet-sharpe-ladder`
 - Deadline: 24 Des 2026 19:00 WIB (24 Dec 2026, 12:00 UTC)
 
-## License
+  ## License
 
-MIT — see [LICENSE](LICENSE).
+  MIT — see [LICENSE](LICENSE).
+  
